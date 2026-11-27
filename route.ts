@@ -102,7 +102,7 @@ Generate a complete YouTube packaging suite:
 3. Exactly 3 Viral YouTube Shorts scripts repurposed from the core insight. Each must have a scroll-stopping 3-second openingHook, an estimatedDuration (e.g. "36s", "45s"), a visualCue for the editor, and a tight spoken scriptBody.`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-3.8-flash",
+      model: "gemini-1.5-flash",
       contents: prompt,
       config: {
         responseMimeType: "application/json",
